@@ -1,7 +1,24 @@
 import { useEffect, useState, useRef } from "react";
 import { PauseIcon, PlayIcon } from "@heroicons/react/20/solid";
 import { SpeakerXMarkIcon } from "@heroicons/react/16/solid";
-import getBlobDuration from "get-blob-duration";
+
+function getBlobDuration(url) {
+  return new Promise((resolve, reject) => {
+    const media = new Audio();
+    media.preload = "metadata";
+
+    media.onloadedmetadata = () => {
+      if (media.duration === Infinity) media.currentTime = 1e101;
+    };
+
+    media.ondurationchange = () => {
+      if (Number.isFinite(media.duration)) resolve(media.duration);
+    };
+
+    media.onerror = () => reject(media.error);
+    media.src = url;
+  });
+}
 
 function MusicPlayer({ url }) {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -48,7 +65,7 @@ function MusicPlayer({ url }) {
 
   const timeFormat = (time) => {
     return `${String(Math.floor(time / 60)).padStart(2, "0")}:${String(
-      Math.floor(time % 60)
+      Math.floor(time % 60),
     ).padStart(2, "0")}`;
   };
 
