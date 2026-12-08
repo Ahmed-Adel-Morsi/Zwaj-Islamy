@@ -3,7 +3,7 @@
 > Arabic-first Islamic matchmaking platform for profile discovery, advanced filtering, and guided bride/groom form submission.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-06B6D4?logo=tailwindcss&logoColor=white)
 ![RTL Arabic](https://img.shields.io/badge/Language-Arabic%20RTL-0f766e)
 
@@ -29,8 +29,8 @@ It is based on the initiative of Sheikh Abdel Kareem Mahmoud and focuses on prac
 ### Frontend
 
 - React 18
-- React Router DOM 6
-- Vite 5
+- React Router DOM 7
+- Vite 8
 
 ### UI and Styling
 
@@ -43,7 +43,6 @@ It is based on the initiative of Sheikh Abdel Kareem Mahmoud and focuses on prac
 
 - Swiper
 - react-media-recorder
-- get-blob-duration
 - react-hot-toast
 - html2canvas
 
@@ -89,8 +88,8 @@ src/
 
 ### Prerequisites
 
-- Node.js 18+
-- npm 9+
+- Node.js 24.x
+- npm 11+
 
 ### Install and Run
 
